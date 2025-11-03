@@ -1,0 +1,297 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+.contiguo {
+  display: flex;
+  margin-left: 20px;
+  align-items: center;    /* Centra verticalmente */
+}
+
+.contiguo_ss {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 1%;
+  margin-top: 40px;
+  text-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5);
+  
+}
+
+
+
+
+    .imagen-circular {
+    width: 200px; /* Ajusta el ancho según necesites */
+    height: 250px; /* La altura debe ser igual al ancho */
+    border-radius: 50%; /* Esto crea la forma circular */
+    /* Propiedades opcionales para mejorar la apariencia */
+    object-fit: cover; /* Asegura que la imagen cubra el área circular sin distorsionarse */
+    border: 2px solid #ccc; /* Agrega un borde si lo deseas */
+    }
+        
+    body {
+        background-color: #f5f7fa;
+        color: #333;
+        line-height: 1.6;
+        padding: 20px;
+        }
+        
+    .container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: white;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+        }
+        
+        /* Encabezado */
+    .header {
+    background: linear-gradient(135deg, #2c3e50, #4a6491);
+    color: white;
+    padding: 15px;
+    text-align: center;
+     display: flex;
+    justify-content: right;
+    margin: 0px;
+        }
+        
+        .name {
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 1px;
+            letter-spacing: 1px;
+        }        
+        
+        .title {
+            font-size: 22px;
+            font-weight: 300;
+            opacity: 0.9;
+            text-align: center;
+        }        
+        
+        /* Contenido principal */
+        .contenido-principal {
+            display: flex;
+            flex-wrap: wrap;
+        }        
+        
+        /* Columna izquierda */
+        .izquierda-columna {
+            flex: 1;
+            min-width: 300px;
+            background-color: #a5a5a5;
+            padding: 30px;
+        }
+        
+        /* Columna derecha */
+        .derecha-columna {
+            flex: 2;
+            min-width: 400px;
+            padding: 30px;
+        }
+        
+        /* Secciones */
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #eaeaea;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background-color: #4a6491;
+        }
+        
+        /* Referencias */
+        .referencia {
+            margin-bottom: 15px;
+        }
+        
+        .referencia-nombre {
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        
+        .referencia-detalles {
+            font-size: 14px;
+            color: #666;
+        }
+        
+        /* Idiomas */
+        .language {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .language-name {
+            font-weight: 500;
+            margin-right: 10px;
+        }
+        
+        .language-level {
+            display: flex;
+        }
+        
+        .punto {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: #ddd;
+            margin-right: 5px;
+        }
+        
+        .punto.relleno {
+            background-color: #4a6491;
+        }
+        
+        /* Habilidades */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .skill {
+            background-color: #e9ecef;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        
+        /* Educación y Experiencia */
+        .linea_tiempo {
+            position: relative;
+            padding-left: 30px;
+        }
+        
+        .línea_de_tiempo::after {
+            content: '';
+            position: absolute;
+            left: 7px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background-color: #eaeaea;
+        }
+        
+        .timeline-item {
+            position: relative;
+            margin-bottom: 25px;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -33px;
+            top: 5px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #4a6491;
+            border: 3px solid white;
+            box-shadow: 0 0 0 2px #4a6491;
+        }
+        
+        .timeline-year {
+            font-weight: 600;
+            color: #4a6491;
+            margin-bottom: 5px;
+        }
+        
+        .timeline-title {
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        
+        .timeline-subtitle {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 10px;
+        }
+        
+        .timeline-details {
+            font-size: 14px;
+            color: #555;
+        }
+        
+        .timeline-details ul {
+            padding-left: 20px;
+        }
+        
+        .timeline-details li {
+            margin-bottom: 5px;
+        }
+        
+        /* Pie de página */
+        .footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 14px;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .main-content {
+                flex-direction: column;
+            }
+            
+            .left-column, .right-column {
+                min-width: 100%;
+            }
+        }
+
+        #miobjetivo {
+            padding: 20px;
+            margin-top: 10px;
+        }
+
+        .resaltado {
+            background-color: rgb(255, 255, 255);
+            border-color: red;
+            font-weight: bold;
+        }
+
+        .bottons {
+            border: none; 
+            color: rgb(255, 255, 255); 
+            background-color: #2c3e50;
+            padding: 14px 28px; 
+            cursor: pointer; 
+            border-radius: 15px;
+        }
+
